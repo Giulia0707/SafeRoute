@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa - SafeRoute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-theme">
+
+    <!-- Header Navigation -->
+    <header class="navbar dark-nav">
+        <div class="logo">
+            <i class="fa-solid fa-location-pin-lock logo-icon"></i>
+            <div class="logo-text">
+                <span class="brand">SafeRoute</span>
+                <span class="sub-brand">ROTA SEGURA</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link">Início</a>
+            <a href="sobre.html" class="nav-link">Sobre</a>
+            <a href="mapa.html" class="nav-link active">Mapa</a>
+        </nav>
+    </header>
+
+    <!-- Map Header Bar -->
+    <div class="map-header-bar">
+        <div class="map-header-left">
+            <i class="fa-solid fa-location-dot header-map-icon"></i>
+            <div>
+                <h2>Mapa de Jacobina</h2>
+                <p>Visualize as rotas de fuga, pontos de apoio e áreas de risco.</p>
+            </div>
+        </div>
+        <div class="map-header-right">
+            <span>JACOBINA - BA</span>
+        </div>
+    </div>
+
+    <!-- Map Container com o Mapa Integrado de Jacobina -->
+    <div class="map-wrapper" style="height: 450px; position: relative;">
+        <iframe 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            loading="lazy" 
+            allowfullscreen 
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-40.5400%2C-11.2050%2C-40.4900%2C-11.1600&amp;layer=mapnik&amp;marker=-11.1811%2C-40.5180">
+        </iframe>
+        
+        <!-- Legend Overlay -->
+        <div class="map-legend">
+            <div class="legend-item"><span class="line-green"></span> Rotas de fuga</div>
+            <div class="legend-item"><i class="fa-solid fa-circle-user icon-green"></i> Pontos seguros</div>
+            <div class="legend-item"><i class="fa-solid fa-shield-halved icon-blue"></i> Pontos de apoio</div>
+            <div class="legend-item"><i class="fa-solid fa-triangle-exclamation icon-red"></i> Áreas de risco</div>
+        </div>
+    </div>
+    
+
+    <!-- Emergency Contacts Section -->
+    <section class="emergency-section">
+        <div class="emergency-title">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+                <h3>Telefones úteis</h3>
+                <p>Em caso de emergência, ligue:</p>
+            </div>
+        </div>
+
+        <div class="phone-cards-grid">
+            <div class="phone-card red-card">
+                <i class="fa-solid fa-fire"></i>
+                <span class="card-name">Corpo de Bombeiros</span>
+                <span class="phone-number">193</span>
+                <a href="tel:193" class="btn-call"><i class="fa-solid fa-phone"></i> Ligar</a>
+            </div>
+
+            <div class="phone-card blue-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span class="card-name">Polícia Militar</span>
+                <span class="phone-number">190</span>
+                <a href="tel:190" class="btn-call"><i class="fa-solid fa-phone"></i> Ligar</a>
+            </div>
+
+            <div class="phone-card purple-card">
+                <i class="fa-solid fa-user-shield"></i>
+                <span class="card-name">Polícia Civil</span>
+                <span class="phone-number">74 3621-1415</span>
+                <a href="tel:197" class="btn-call"><i class="fa-solid fa-phone"></i> Ligar</a>
+            </div>
+
+            <div class="phone-card deep-red-card">
+                <i class="fa-solid fa-kit-medical"></i>
+                <span class="card-name">SAMU</span>
+                <span class="phone-number">192</span>
+                <a href="tel:192" class="btn-call"><i class="fa-solid fa-phone"></i> Ligar</a>
+            </div>
+
+            <div class="phone-card orange-card">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span class="card-name">Defesa Civil</span>
+                <span class="phone-number">74 99800-8846</span>
+                <a href="tel:199" class="btn-call"><i class="fa-solid fa-phone"></i> Ligar</a>
+            </div>
+        </div>
+
+        <div class="info-alert">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Esses números são essenciais para o atendimento em situações de emergência. Mantenha-os sempre à mão!</span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dark footer-sobre">
+        <div class="footer-content">
+            <div class="logo small-logo">
+                <i class="fa-solid fa-location-pin-lock logo-icon"></i>
+                <div class="logo-text">
+                    <span class="brand">SafeRoute</span>
+                    <span class="sub-brand">ROTA SEGURA</span>
+                </div>
+            </div>
+            <span class="footer-city">Informação, prevenção e segurança para todos.</span>
+        </div>
+    </footer>
+
+</body>
+</html>
